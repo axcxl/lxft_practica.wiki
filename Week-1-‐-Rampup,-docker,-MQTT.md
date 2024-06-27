@@ -46,7 +46,7 @@ ESP32 dev env:
 
 Docker resources:
 * https://docs.docker.com/engine/install/ubuntu/
-* https://github.com/axcxl/recipes.docker/tree/main/ESP_developer -> I actually did this for Arduino a while ago, can use as a starting point, runs the IDE in docker. In the process of updating it to work after 4 years ☺
+* (IGNORE THIS FOR NOW) https://github.com/axcxl/recipes.docker/tree/main/ESP_developer -> I actually did this for Arduino a while ago, can use as a starting point, runs the IDE in docker. In the process of updating it to work after 4 years ☺
 
 MQTT (protocol that will be used for communication between boards and server):
 * https://mqtt.org/
