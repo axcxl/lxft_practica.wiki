@@ -10,6 +10,8 @@ Idea is to separate the code reading the sensors from the code communicating to 
 There are two things to investigate:
 * how to run different code on each CPU core (can this be easily done?) -> backup: check if we can start multiple threads (keyworks: POSIX, pthreads)
 * how to send data from one core to another and how to sync this
+![dual_core](https://github.com/user-attachments/assets/77b9cc86-3c28-4a00-8ff1-fbfd820de131)
+
 
 Keep this time-boxed to 1 day. If it proves too complicated, we will keep everything on one core.
 
