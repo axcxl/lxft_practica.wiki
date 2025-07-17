@@ -3,3 +3,4 @@
 Extra topics:
 * cooling - reduce CPU frequency or add radiator
 * watchdog
+* add wifi part
